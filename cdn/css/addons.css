@@ -2109,3 +2109,36 @@ body .aboutMain .wkr>ul:nth-child(2)>li>a{width:100%!important;height:100%!impor
   .prodbaseinfo_a .ul_prodinfos li{font-size:13px!important;line-height:1.8!important;}
   .prodbaseinfo_a .hottel{font-size:21px!important;}
 }
+
+/* ---------- v20261206i 首页常见问题：桌面端列表拉满右栏宽度 ---------- */
+.newMain .new_r .quetion,#faqs{width:100%!important;box-sizing:border-box!important;}
+#faqs dl{width:100%!important;box-sizing:border-box!important;}
+#faqs dt,#faqs dd{box-sizing:border-box!important;}
+#faqs dt>p{width:auto!important;margin:0!important;padding:0!important;background:none!important;}
+#faqs dt>p>a{display:block!important;width:auto!important;}
+
+/* ---------- v20261206i 首页常见问题：桌面端卡片手风琴，四行等高铺满右栏 ---------- */
+@media (min-width:769px){
+.newMain .new_r .quetion{height:396px!important;overflow:hidden!important;padding:0!important;margin:26px 0 0!important;display:flex!important;flex-direction:column!important;gap:10px!important}
+.newMain .new_r .quetion dl{flex:1 1 0!important;min-height:0!important;margin:0!important;padding:0!important;background:#fbfdff!important;border:1px solid #e9f1f9!important;border-radius:10px!important;overflow:hidden!important;display:flex;flex-direction:column;justify-content:center;transition:flex-grow .2s ease}
+.newMain .new_r .quetion dt{background:none!important;padding:0 13px!important;margin:0!important;height:auto!important;overflow:visible!important;display:block}
+.newMain .new_r .quetion dt p{margin:0!important;width:100%!important;height:auto!important;padding:0 22px 0 0!important;background:none!important;position:relative;cursor:pointer;box-sizing:border-box}
+.newMain .new_r .quetion dt p a{font-size:14px!important;line-height:1.55!important;color:#22415c!important;font-weight:600;display:block;text-decoration:none}
+.newMain .new_r .quetion dt p::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);color:#32b0ec;font:700 16px/1 Arial}
+.newMain .new_r .quetion dd{display:none!important;background:none!important;padding:0 13px!important;margin:8px 0 0!important;overflow:visible!important}
+.newMain .new_r .quetion dl.on{flex:3 1 0!important;background:#fff!important;border-color:#cfe6f8!important;justify-content:flex-start;padding-top:14px!important;box-shadow:0 6px 16px rgba(47,165,253,.10)}
+.newMain .new_r .quetion dl.on dt p a{color:#12639e!important}
+.newMain .new_r .quetion dl.on dt p::after{content:"–"}
+.newMain .new_r .quetion dl.on dd{display:block!important;animation:mnIn .2s ease}
+.newMain .new_r .quetion dd span{margin:0!important;width:auto!important;height:auto!important;padding:0 0 0 11px!important;background:none!important;border-left:3px solid #2fa5fd;display:block!important;font-size:12.8px!important;line-height:1.8!important;color:#4a5560!important;overflow:visible!important}
+.newMain .new_r .quetion dd span a{color:#2fa5fd!important}
+}
+
+/* ---------- v20261206i 首页常见问题：桌面端卡片底色加强 ---------- */
+@media (min-width:769px){
+.newMain .new_r .quetion dl{background:#f5faff!important;border:1px solid #dcecf9!important;border-left:3px solid #b8dcf5!important}
+.newMain .new_r .quetion dt p a{font-size:14px!important}
+.newMain .new_r .quetion dl.on{border-left-width:3px!important;border-left-color:#32b0ec!important;background:#fff!important;border-color:#bfe0f7!important}
+.newMain .new_r .quetion dt p::after{color:#8fc4e8}
+.newMain .new_r .quetion dl.on dt p::after{color:#1f8fe0}
+}
